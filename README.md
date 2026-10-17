@@ -90,7 +90,7 @@ curl -X POST http://localhost:8000/classify \
   "severity": "high",
   "routing": "security_team",
   "reason": "Account lockout may indicate security incident requiring investigation",
-  "model": "claude-3-haiku-20240307"
+  "model": "claude-haiku-5-5"
 }
 ```
 
