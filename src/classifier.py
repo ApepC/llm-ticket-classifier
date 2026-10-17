@@ -39,7 +39,7 @@ except ImportError as e:
 console = Console()
 
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY", "")
-MODEL             = "claude-3-haiku-20240307"   # Fast + cheap for classification
+MODEL             = "claude-haiku-5-5"   # Fast + cheap for classification
 MAX_TOKENS        = 256
 
 # ── Few-shot examples ────────────────────────────────────────
